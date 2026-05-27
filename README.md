@@ -1,16 +1,31 @@
-## Hi there 👋
+## Hi I'm Jeel 👋
 
-<!--
-**jeelvakadiya/jeelvakadiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📱 Android Development | 🌐 Frontend & Backend Development
 
-Here are some ideas to get you started:
+🚀 Tech Stack:
+• Kotlin
+• Java
+• JavaScript
+• HTML5
+• CSS3
+• React
+• Node.js
+• Express.js
+• Firebase
+• MongoDB
+• REST API
+• Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Tools:
+• Android Studio
+• VS Code
+• Postman
+• Figma
+
+🔥 Currently Building:
+Modern Android apps & Full Stack web projects
+
+🎯 Goal:
+To become a professional Full Stack & Android Developer
+
+⚡ Always learning new technologies and improving coding skills
